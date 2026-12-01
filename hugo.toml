@@ -1,0 +1,53 @@
+baseURL = 'https://davidschober.github.io/recipes/'
+locale = 'en-us'
+title = 'Recipes'
+
+[params]
+  description = 'Recipes from the family'
+
+# Extra output formats:
+#   /index.json – every recipe as JSON (front matter + rendered markdown)
+#   /index.md   – the whole collection as one markdown file (used for the pandoc book)
+[mediaTypes.'text/markdown']
+  suffixes = ['md', 'markdown']
+
+[outputFormats.markdown]
+  mediaType = 'text/markdown'
+  baseName = 'index'
+  isPlainText = true
+
+[outputs]
+  home = ['html', 'rss', 'json', 'markdown']
+  page = ['html']
+
+[taxonomies]
+  category = 'categories'
+  tag = 'tags'
+
+[[menus.main]]
+  name = 'All Recipes'
+  pageRef = '/siteindex'
+  weight = 1
+  [menus.main.params]
+    icon = 'list'
+
+[[menus.main]]
+  name = 'Categories'
+  pageRef = '/categories'
+  weight = 2
+  [menus.main.params]
+    icon = 'folder'
+
+[[menus.main]]
+  name = 'Tags'
+  pageRef = '/tags'
+  weight = 3
+  [menus.main.params]
+    icon = 'tag'
+
+[[menus.main]]
+  name = 'Search'
+  pageRef = '/search'
+  weight = 4
+  [menus.main.params]
+    icon = 'search'

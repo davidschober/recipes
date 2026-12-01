@@ -1,0 +1,5 @@
+<form class="search-form" role="search" action="{{ (site.GetPage "/search").RelPermalink }}">
+  <label for="home-search" class="visually-hidden">Search recipes</label>
+  <input id="home-search" type="search" name="q" placeholder="Search recipes…" autocomplete="off" enterkeyhint="search">
+  <button type="submit">{{ partial "icon.html" "search" }}<span class="visually-hidden">Search</span></button>
+</form>

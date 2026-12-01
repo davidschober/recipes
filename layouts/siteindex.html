@@ -1,0 +1,20 @@
+{{ define "main" }}
+<h1>All Recipes</h1>
+<nav class="toc" aria-label="Jump to category">
+  <ul>
+    {{- range site.Taxonomies.categories.Alphabetical }}
+    <li><a href="#{{ .Page.Title | anchorize }}">{{ .Page.Title }}</a></li>
+    {{- end }}
+  </ul>
+</nav>
+{{- range site.Taxonomies.categories.Alphabetical }}
+<section aria-labelledby="{{ .Page.Title | anchorize }}">
+  <h2 id="{{ .Page.Title | anchorize }}">{{ .Page.Title }}</h2>
+  <ul class="recipe-list">
+    {{- range .Pages.ByTitle }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}
+{{ end }}

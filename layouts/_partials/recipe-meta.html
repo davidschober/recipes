@@ -1,0 +1,19 @@
+{{- $fields := slice
+  (dict "label" "Prep time" "icon" "scissors" "value" .Params.prepTime)
+  (dict "label" "Cook time" "icon" "clock" "value" .Params.cookTime)
+  (dict "label" "Servings" "icon" "pie-chart" "value" .Params.servings) -}}
+{{- $shown := slice -}}
+{{- range $fields -}}
+  {{- $v := strings.TrimSpace (string (.value | default "")) -}}
+  {{- if and $v (ne $v "-") -}}{{- $shown = $shown | append (merge . (dict "value" $v)) -}}{{- end -}}
+{{- end -}}
+{{- with $shown }}
+<dl class="recipe-meta">
+  {{- range . }}
+  <div>
+    <dt>{{ partial "icon.html" .icon }}{{ .label }}</dt>
+    <dd>{{ .value }}</dd>
+  </div>
+  {{- end }}
+</dl>
+{{- end }}

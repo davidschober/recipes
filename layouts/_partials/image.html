@@ -1,0 +1,11 @@
+{{- /* Responsive image. Context: dict "img" resource "alt" string "sizes" string "class" string "eager" bool */ -}}
+{{- with .img -}}
+{{- $small := .Resize "600x webp q75" -}}
+{{- $large := .Resize (printf "%dx webp q75" (cond (gt .Width 1200) 1200 .Width)) -}}
+<img src="{{ $small.RelPermalink }}"
+     srcset="{{ $small.RelPermalink }} {{ $small.Width }}w, {{ $large.RelPermalink }} {{ $large.Width }}w"
+     sizes="{{ $.sizes | default "100vw" }}"
+     width="{{ $small.Width }}" height="{{ $small.Height }}"
+     alt="{{ $.alt }}"{{ with $.class }} class="{{ . }}"{{ end }}
+     {{ if $.eager }}fetchpriority="high"{{ else }}loading="lazy"{{ end }} decoding="async">
+{{- end -}}

@@ -1,0 +1,16 @@
+<header class="site-header">
+  <a class="site-title" href="{{ site.Home.RelPermalink }}"{{ if .IsHome }} aria-current="page"{{ end }}>{{ site.Title }}</a>
+  <nav aria-label="Main">
+    <ul>
+      {{- $page := . }}
+      {{- range site.Menus.main }}
+      <li>
+        <a href="{{ .URL }}"{{ if $page.IsMenuCurrent .Menu . }} aria-current="page"{{ end }}>
+          {{- with .Params.icon }}{{ partial "icon.html" . }}{{ end }}
+          <span>{{ .Name }}</span>
+        </a>
+      </li>
+      {{- end }}
+    </ul>
+  </nav>
+</header>

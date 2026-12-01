@@ -1,0 +1,12 @@
+{
+  "name": "recipes",
+  "private": true,
+  "description": "Family recipes — Hugo site with Pagefind search",
+  "scripts": {
+    "build": "hugo --gc --minify && pagefind --site public",
+    "dev": "hugo --gc && pagefind --site public && hugo server --renderToMemory=false --disableFastRender"
+  },
+  "devDependencies": {
+    "pagefind": "1.6.0"
+  }
+}
