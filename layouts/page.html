@@ -1,0 +1,25 @@
+{{ define "main" }}
+<article class="recipe" data-pagefind-body>
+  <header class="recipe-header">
+    <h1>{{ .Title }}</h1>
+    {{ partial "recipe-meta.html" . }}
+    {{ partial "terms.html" (dict "page" . "taxonomy" "categories" "label" "Categories" "filter" "category") }}
+    {{ partial "terms.html" (dict "page" . "taxonomy" "tags" "label" "Tags" "filter" "tag") }}
+  </header>
+
+  {{ with partial "page-image.html" . }}
+  <figure class="recipe-photo">
+    {{ partial "image.html" (dict "img" . "alt" (printf "Photo of %s" $.Title) "sizes" "(min-width: 60rem) 28rem, 100vw" "eager" true) }}
+  </figure>
+  {{ end }}
+
+  <div class="cook-tools" data-cook-tools hidden data-pagefind-ignore>
+    <button type="button" data-wake-lock aria-pressed="false" hidden>{{ partial "icon.html" "sun" }}<span>Keep screen on</span></button>
+    <button type="button" data-clear-checks>{{ partial "icon.html" "rotate" }}<span>Clear checks</span></button>
+  </div>
+
+  <div class="recipe-body" data-recipe="{{ .File.ContentBaseName }}">
+    {{ .Content }}
+  </div>
+</article>
+{{ end }}

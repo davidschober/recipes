@@ -1,0 +1,14 @@
+{{ define "main" }}
+<header class="page-header">
+  {{ with partial "page-image.html" . }}
+  {{ partial "image.html" (dict "img" (.Fill "1200x400 smart") "alt" "" "class" "banner" "eager" true "sizes" "(min-width: 60rem) 56rem, 100vw") }}
+  {{ end }}
+  <h1>{{ .Title }}</h1>
+  <p class="count">{{ len .Pages }} {{ cond (eq (len .Pages) 1) "recipe" "recipes" }}</p>
+</header>
+<ul class="recipe-list">
+  {{- range .Pages.ByTitle }}
+  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+  {{- end }}
+</ul>
+{{ end }}

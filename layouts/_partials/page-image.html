@@ -1,0 +1,2 @@
+{{- /* Finds assets/<urlized-title>.jpg for a page, if one exists. */ -}}
+{{- return resources.Get (printf "%s.jpg" (urlize .Title)) -}}

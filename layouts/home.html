@@ -1,0 +1,27 @@
+{{ define "main" }}
+<div class="hero">
+  {{ with resources.Get "home.jpg" }}
+  {{ partial "image.html" (dict "img" . "alt" "The Ligurian coast, with an old cannon on a stone wall overlooking the sea" "eager" true "sizes" "(min-width: 60rem) 56rem, 100vw") }}
+  {{ end }}
+  <h1>{{ site.Params.description }}</h1>
+</div>
+
+{{ partial "search-form.html" . }}
+
+<section aria-labelledby="categories-heading">
+  <h2 id="categories-heading">Categories</h2>
+  <ul class="cards">
+    {{- range site.Taxonomies.categories.Alphabetical }}
+    <li>
+      <a class="card" href="{{ .Page.RelPermalink }}">
+        {{- with partial "page-image.html" .Page }}
+        {{ partial "image.html" (dict "img" (.Fill "600x350 smart") "alt" "" "sizes" "(min-width: 40rem) 18rem, 100vw") }}
+        {{- end }}
+        <span class="card-title">{{ .Page.Title }}</span>
+        <span class="card-count">{{ .Count }} {{ cond (eq .Count 1) "recipe" "recipes" }}</span>
+      </a>
+    </li>
+    {{- end }}
+  </ul>
+</section>
+{{ end }}

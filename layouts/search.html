@@ -1,0 +1,10 @@
+{{ define "head" }}
+<link rel="stylesheet" href="{{ site.Home.RelPermalink }}pagefind/pagefind-ui.css">
+<script src="{{ site.Home.RelPermalink }}pagefind/pagefind-ui.js" defer></script>
+{{ end }}
+{{ define "main" }}
+<h1>Search</h1>
+<div id="search" class="search" data-bundle="{{ site.Home.RelPermalink }}pagefind/">
+  <noscript><p>Search needs JavaScript. You can browse <a href="{{ (site.GetPage "/siteindex").RelPermalink }}">all recipes</a> instead.</p></noscript>
+</div>
+{{ end }}
