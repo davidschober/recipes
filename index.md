@@ -365,16 +365,7 @@ Prep Time:30 min | Cook Time : 50 min | Servings: 4-8 |
 ## Stuffed Artichokes
 
 Prep Time:- | Cook Time : - | Servings: - |
----
-categories:
-- Appetizers
-cookTime: ''
-prepTime: ''
-servings: ''
-tags:
-- Needs Work
-title: Stuffed Artichokes
----
+
 
 
 
@@ -1099,6 +1090,43 @@ Prep Time:- | Cook Time : - | Servings: - |
 
 # Cookies
 
+## ‘Ncicirata
+
+Prep Time:- | Cook Time : - | Servings: - |
+
+### Ingredients 
+
+* 3 large eggs
+* 2 tablespoons sugar
+* 2 tablespoons oil I used canola
+* 1 teaspoon pure vanilla extract
+* 2 tablespoons grappa limoncello or rum are also good choices
+* 1/2 cup milk
+* 1/8 teaspoon fine sea salt
+* 1 teaspoon baking powder
+* 3 1/4 cups all-purpose flour approximately
+* vegetable oil for deep frying
+* Honey Mixture
+  * 1 cup honey
+  * grated zest of a lemon
+  * sprinkles of your choice
+
+### Directions 
+
+* In a medium sized bowl whisk together the eggs, sugar, oil, vanilla extract, grappa and milk.
+* Stir in the salt, baking powder, 3 cups of the flour and the remaining 1/4 cup of flour only as much as you need to achieve a soft malleable dough.
+* Transfer the dough to a lightly floured work surface and with floured hands knead lightly for a minute.
+* Cover the dough with plastic wrap and allow to rest for a 1/2 hour.
+* Cut off small pieces of dough and roll out into 1/2 inch thick ropes. If the dough feels sticky, dust your hands lightly with flour.
+* Cut pea size pieces and when all cut fry in hot oil until golden brown
+* Heat honey and grated zest
+* Stir in fried dough pieces
+* When coated drop by spoonful onto wet marble slab
+* Decorate with colored sprinkles
+
+
+
+
 ## Amaretti
 
 Prep Time:- | Cook Time : 25-35 min | Servings: - |
@@ -1515,6 +1543,8 @@ Prep Time:- | Cook Time : - | Servings: 2 dozen |
 
 
 
+# Desserts
+
 ## ‘Ncicirata
 
 Prep Time:- | Cook Time : - | Servings: - |
@@ -1551,8 +1581,6 @@ Prep Time:- | Cook Time : - | Servings: - |
 
 
 
-
-# Desserts
 
 ## Apple Cinnamon Cake
 
@@ -2244,43 +2272,6 @@ Prep Time:- | Cook Time : - | Servings: - |
 * Beat egg whites until stiff. Fold into cheese mixture.
 * Refrigerate
 * Shred chocolate over top
-
-
-
-## ‘Ncicirata
-
-Prep Time:- | Cook Time : - | Servings: - |
-
-### Ingredients 
-
-* 3 large eggs
-* 2 tablespoons sugar
-* 2 tablespoons oil I used canola
-* 1 teaspoon pure vanilla extract
-* 2 tablespoons grappa limoncello or rum are also good choices
-* 1/2 cup milk
-* 1/8 teaspoon fine sea salt
-* 1 teaspoon baking powder
-* 3 1/4 cups all-purpose flour approximately
-* vegetable oil for deep frying
-* Honey Mixture
-  * 1 cup honey
-  * grated zest of a lemon
-  * sprinkles of your choice
-
-### Directions 
-
-* In a medium sized bowl whisk together the eggs, sugar, oil, vanilla extract, grappa and milk.
-* Stir in the salt, baking powder, 3 cups of the flour and the remaining 1/4 cup of flour only as much as you need to achieve a soft malleable dough.
-* Transfer the dough to a lightly floured work surface and with floured hands knead lightly for a minute.
-* Cover the dough with plastic wrap and allow to rest for a 1/2 hour.
-* Cut off small pieces of dough and roll out into 1/2 inch thick ropes. If the dough feels sticky, dust your hands lightly with flour.
-* Cut pea size pieces and when all cut fry in hot oil until golden brown
-* Heat honey and grated zest
-* Stir in fried dough pieces
-* When coated drop by spoonful onto wet marble slab
-* Decorate with colored sprinkles
-
 
 
 
